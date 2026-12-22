@@ -1,6 +1,14 @@
 {
     "keyboard": "jamesdonkey/j4",
     "keymap": "sephdotwmv",
+    "config": {
+        "keyboard_name": "Keychron J4",
+        "manufacturer": "Keychron",
+        "usb": {
+            "vid": "0x3434",
+            "pid": "0x0408"
+        }
+    },
     "layout": "LAYOUT_ansi_87",
     "modules": [
         "openrgb"
