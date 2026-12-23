@@ -11,7 +11,7 @@
     },
     "layout": "LAYOUT_ansi_87",
     "modules": [
-        "openrgb"
+        "OpenRGBDevelopers"
     ],
     "layers": [
         [
