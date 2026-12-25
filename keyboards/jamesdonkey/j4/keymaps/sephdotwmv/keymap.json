@@ -11,6 +11,6 @@
     },
     "layout": "LAYOUT_ansi_87",
     "modules": [
-        "OpenRGBDevelopers"
+        "openrgb"
     ]
 }
