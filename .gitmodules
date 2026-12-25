@@ -1,0 +1,3 @@
+[submodule "modules/openrgb"]
+	path = modules/openrgb
+	url = https://github.com/sephdotmp3/QMK-OpenRGB-keychron
